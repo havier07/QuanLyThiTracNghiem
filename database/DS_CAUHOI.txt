@@ -1,0 +1,78 @@
+77
+1,INT1154,Cau truc du lieu nao hoat dong theo nguyen tac LIFO (Vao sau ra truoc)?,Hang doi (Queue),Ngan xep (Stack),Danh sach lien ket (Linked List),Cay (Tree),B
+2,INT1154,Do phuc tap thoi gian trung binh cua thuat toan QuickSort la gi?,O(n),O(n log n),O(n^2),O(log n),B
+3,INT1154,Cay nhi phan tim kiem (BST) co dac diem nao sau day?,Node trai > Node cha,Node phai < Node cha,Node trai < Node cha va Node phai > Node cha,Tat ca node bang nhau,C
+16,INT1154,Cau truc du lieu nao hoat dong theo nguyen tac FIFO (Vao truoc ra truoc)?,Ngan xep (Stack),Hang doi (Queue),Cay nhi phan,Do thi,B
+17,INT1154,Do phuc tap thoi gian cua thuat toan tim kiem nhi phan (Binary Search) la gi?,O(1),O(log n),O(n),O(n log n),B
+18,INT1154,Phep duyet cay nhi phan nao cho ra thu tu tang dan tren BST?,Duyet truoc (NLR),Duyet giua (LNR),Duyet sau (LRN),Duyet theo muc (BFS),B
+19,INT1154,Thuat toan sap xep nao co do phuc tap truong hop xau nhat la O(n log n)?,QuickSort,BubbleSort,MergeSort,InsertionSort,C
+20,INT1154,Trong danh sach lien ket don moi node chua nhung thanh phan nao?,Chi chua du lieu,Du lieu va con tro toi node ke tiep,Hai con tro trai phai,Chi so mang,B
+21,INT1154,Do phuc tap truy cap mot phan tu theo chi so trong mang tinh la bao nhieu?,O(1),O(log n),O(n),O(n^2),A
+22,INT1154,Cay AVL la loai cay gi?,Cay nhi phan day du,Cay nhi phan tim kiem tu can bang,Cay B-Tree,Cay Trie,B
+23,INT1154,Trong bang bam (Hash Table) hien tuong hai khoa co cung gia tri bam goi la gi?,Tran bo nho,Xung dot (Collision),Phan manh,Lap vo han,B
+24,INT1154,Cau truc du lieu nao thuong dung de cai dat thuat toan BFS?,Stack,Queue,Priority Queue,Hash Map,B
+25,INT1154,Do cao toi thieu cua cay nhi phan co n nut la bao nhieu?,floor(log2(n)),n - 1,n / 2,sqrt(n),A
+26,INT1154,Thuat toan nao dung de tim cay khung nho nhat (MST)?,Dijkstra,Kruskal,Floyd-Warshall,Bellman-Ford,B
+27,INT1154,Trong Heap cuc dai (Max-Heap) phan tu lon nhat nam o dau?,Nut la ngoai cung ben phai,Nut goc (Root),Nut la ngoai cung ben trai,Bat ky vi tri nao,B
+13,BAS1203,Do thi co chu trinh Euler khi nao?,Moi dinh cua do thi deu co bac chan,Moi dinh deu co bac le,Co dung 2 dinh bac le,La do thi co huong,A
+14,BAS1203,Co bao nhieu tap con duoc tao ra tu mot tap hop co 3 phan tu?,3,6,8,9,C
+15,BAS1203,Thuat toan Dijkstra duoc su dung de giai quyet bai toan nao?,Sap xep mang,Tim duong di ngan nhat tren do thi,Tim cay khung nho nhat,Duyet do thi theo chieu sau,B
+28,BAS1203,Tong bac cua tat ca cac dinh trong mot do thi vo huong bang gi?,So canh,2 lan so canh,So dinh,Binh phuong so canh,B
+29,BAS1203,Mot cay co n dinh thi co bao nhieu canh?,n,n - 1,n + 1,2n,B
+30,BAS1203,Menh de phu dinh cua (P AND Q) theo luat De Morgan la gi?,(NOT P) AND (NOT Q),(NOT P) OR (NOT Q),P OR Q,P -> Q,B
+31,BAS1203,Co bao nhieu hoan vi cua 4 phan tu khac nhau?,12,16,24,32,C
+32,BAS1203,Do thi day du K4 co bao nhieu canh?,4,6,8,12,B
+33,BAS1203,Quan he hai ngoi R tren tap A la quan he tuong duong neu thoa man tinh chat nao?,Phan xa doi xung bac cau,Phan xa phan doi xung bac cau,Chi can doi xung,Chi can bac cau,A
+34,BAS1203,Nguyen ly chuong bo cau (Pigeonhole) phat bieu dieu gi?,Neu n+1 chim o n chuong thi it nhat 1 chuong co >= 2 chim,Moi chuong chi co 1 chim,So chim bang so chuong,Khong co chuong nao rong,A
+4,INT1332,Trong SQL khoa chinh (Primary Key) co dac diem gi?,Duoc phep chua gia tri NULL,Duy nhat va khong the chua gia tri NULL,Duoc phep trung lap du lieu,Chi ap dung cho kieu so nguyen,B
+5,INT1332,Cau lenh nao dung de them du lieu moi vao bang trong CSDL?,UPDATE,SELECT,INSERT INTO,DELETE,C
+6,INT1332,Ky hieu nao dai dien cho viec lay toan bo cac cot trong cau lenh SELECT?,&,*,%,#,B
+35,INT1332,Menh de nao trong SQL dung de loc ket qua sau khi nhom du lieu GROUP BY?,WHERE,HAVING,ORDER BY,DISTINCT,B
+36,INT1332,Khoa ngoai (Foreign Key) dung de lam gi?,Tang toc do tim kiem,Lien ket du lieu giua hai bang,Xoa bang tu dong,Ma hoa du lieu,B
+37,INT1332,Dang chuan 1NF trong thiet ke CSDL yeu cau dieu gi?,Khong co thuoc tinh da tri hay nhom lap,Khong co phu thuoc ham bac cau,Moi thuoc tinh deu la khoa,Chi co 1 bang duy nhat,A
+38,INT1332,Lenh SQL nao dung de xoa toan bo bang khoi co so du lieu?,DELETE TABLE,DROP TABLE,REMOVE TABLE,TRUNCATE TABLE,B
+39,INT1332,Phep ket nao tra ve tat ca cac dong khop tu ca hai bang?,LEFT JOIN,RIGHT JOIN,INNER JOIN,CROSS JOIN,C
+40,INT1332,Tinh chat ACID trong giao tac CSDL bao gom nhung gi?,Atomicity Consistency Isolation Durability,Access Control Index Data,Array Class Interface Data,Auto Commit Insert Delete,A
+41,INT1332,Ham tong hop nao tra ve so luong dong trong SQL?,SUM(),AVG(),COUNT(),MAX(),C
+7,INT1319,Trong mo hinh OSI tang Giao van (Transport) nam o vi tri thu may (tu duoi len)?,3,4,5,6,B
+8,INT1319,Giao thuc nao duoi day dam bao do tin cay tuyet doi khi truyen du lieu?,UDP,IP,TCP,ICMP,C
+9,INT1319,Dia chi IPv4 co chieu dai bao nhieu bit?,16 bit,32 bit,64 bit,128 bit,B
+42,INT1319,Cong (Port) mac dinh cua giao thuc HTTP la bao nhieu?,21,22,80,443,C
+43,INT1319,Cong (Port) mac dinh cua giao thuc HTTPS la bao nhieu?,80,443,25,53,B
+44,INT1319,Thiet bi Router hoat dong chu yeu o tang nao cua mo hinh OSI?,Tang Vat ly (Layer 1),Tang Lien ket du lieu (Layer 2),Tang Mang (Layer 3),Tang Ung dung (Layer 7),C
+45,INT1319,Dia chi MAC co chieu dai bao nhieu bit?,32 bit,48 bit,64 bit,128 bit,B
+46,INT1319,Giao thuc DNS co chuc nang chinh la gi?,Cap phat dia chi IP dong,Phan giai ten mien thanh dia chi IP,Truyen tai tap tin,Gui thu dien tu,B
+47,INT1319,Lenh ping su dung giao thuc nao de kiem tra ket noi mang?,TCP,UDP,ICMP,ARP,C
+48,INT1319,Dia chi IPv6 co chieu dai bao nhieu bit?,32 bit,64 bit,128 bit,256 bit,C
+10,INT1314,Thanh phan cot loi cua He dieu hanh duoc goi la gi?,Shell,Kernel (Nhan),GUI (Giao dien hinh anh),API,B
+11,INT1314,Hien tuong Deadlock (Tat nghen) xay ra khi nao?,Het bo nho RAM,Cac tien trinh cho tai nguyen cua nhau vo thoi han,Loi phan cung,CPU hoat dong 100%,B
+12,INT1314,He dieu hanh Windows hien nay pho bien su dung he thong tap tin (File System) nao?,FAT32,ext4,NTFS,APFS,C
+49,INT1314,Thuat toan lap lich CPU nao phan chia thoi gian theo tung luong (Quantum)?,FCFS,SJF,Round Robin,Priority,C
+50,INT1314,Bo nho ao (Virtual Memory) giup he dieu hanh lam gi?,Tang xung nhip CPU,Chay chuong trinh lon hon dung luong RAM vat ly,Tang toc do o cung,Giam nhiet do may tinh,B
+51,INT1314,Trang thai nao KHONG phai la trang thai cua mot tien trinh (Process)?,Ready,Running,Blocked / Waiting,Compiled,D
+52,INT1314,Cong cu nao dung de dong bo hoa tien trinh tranh xung dot mien gang?,Semaphore,Compiler,Linker,Assembler,A
+53,INT1314,He thong tap tin mac dinh pho bien tren Linux la gi?,NTFS,FAT16,ext4,HFS+,C
+54,INT1314,Loi trang (Page Fault) xay ra khi nao?,Trang can truy cap khong co trong RAM,O cung bi hong,CPU qua tai,Mat ket noi mang,A
+55,INT1314,Lenh nao trong Linux dung de liet ke cac tien trinh dang chay?,ls,cd,ps,mkdir,C
+56,INT1306,Thanh ghi nao luu dia chi cua lenh tiep theo se duoc thuc thi?,AX,PC (Program Counter),SP (Stack Pointer),IR,B
+57,INT1306,Don vi nao trong CPU thuc hien cac phep tinh so hoc va logic?,CU,ALU,Cache,Bus,B
+58,INT1306,Bo nho nao co toc do truy cap nhanh nhat trong he thong phan cap bo nho?,RAM,SSD,Thanh ghi (Register),Cache L3,C
+59,INT1306,He so nhi phan cua so thap phan 13 la gi?,1011,1101,1110,1001,B
+60,INT1306,Kien truc Von Neumann co dac diem gi?,Bo nho lenh va du lieu tach biet,Lenh va du lieu luu chung trong mot bo nho,Chi co 1 thanh ghi,Khong dung CPU,B
+61,INT1339,Bon tinh chat co ban cua lap trinh huong doi tuong OOP la gi?,Dong goi Ke thua Da hinh Truu tuong,Tuan tu Re nhanh Vong lap Ham,Con tro Mang Struct File,Bien Hang Ham Lop,A
+62,INT1339,Trong C++ tu khoa nao dung de khai bao ham ao (Virtual Function)?,static,virtual,const,friend,B
+63,INT1339,Ham huy (Destructor) trong C++ duoc goi khi nao?,Khi khoi tao doi tuong,Khi doi tuong bi huy hoac ra khoi pham vi,Khi goi ham static,Khi bien dich,B
+64,INT1339,Tinh dong goi (Encapsulation) trong OOP giup ich gi?,Che giau du lieu ben trong va bao ve trang thai,Tang toc do CPU,Giam dung luong file,Tu dong sua loi code,A
+65,INT1339,Nap chong toan tu (Operator Overloading) la bieu hien cua tinh chat nao?,Ke thua,Da hinh,Dong goi,Truu tuong,B
+66,INT1340,Mo hinh phat trien phan mem nao di theo tuan tu tung buoc?,Agile,Waterfall (Thac nuoc),Scrum,Kanban,B
+67,INT1340,Trong Scrum thoi gian mot Sprint thuong keo dai bao lau?,1 den 4 tuan,6 thang,1 nam,1 ngay,A
+68,INT1340,Kiem thu hop den (Black-box Testing) tap trung vao dieu gi?,Ma nguon ben trong,Dau vao va dau ra theo yeu cau chuc nang,Cau truc du lieu,Do phuc tap thuat toan,B
+69,INT1341,Thuat toan tim kiem A* su dung ham danh gia f(n) nao?,f(n) = g(n),f(n) = h(n),f(n) = g(n) + h(n),f(n) = g(n) * h(n),C
+70,INT1341,Hoc co giam sat (Supervised Learning) su dung loai du lieu nao?,Du lieu khong gan nhan,Du lieu da duoc gan nhan,Du lieu ngau nhien,Khong can du lieu,B
+71,INT1341,Bai toan phan lop (Classification) cho ket qua dau ra thuoc kieu gi?,Gia tri lien tuc,Nhan roi rac (lop),Do thi,Ma tran don vi,B
+72,INT1414,Trong HTML the nao dung de tao lien ket sieu van ban?,<div>,<a>,<p>,<img>,B
+73,INT1414,CSS duoc su dung de lam gi trong phat trien Web?,Xu ly co so du lieu,Dinh dang giao dien va bo cuc trang web,Tao may chu web,Gui email,B
+74,INT1414,Ma trang thai HTTP 404 co nghia la gi?,Thanh cong,Khong tim thay tai nguyen (Not Found),Loi may chu noi bo,Khong co quyen truy cap,B
+75,INT1434,Ma hoa doi xung su dung bao nhieu khoa cho qua trinh ma hoa va giai ma?,1 khoa chung,2 khoa cong khai va bi mat,3 khoa,Khong can khoa,A
+76,INT1434,Thuat toan nao sau day la thuat toan ma hoa bat doi xung?,AES,DES,RSA,ChaCha20,C
+77,INT1434,Muc dich chinh cua ham bam mat ma (Cryptographic Hash) la gi?,Nen du lieu,Kiem tra tinh toan ven du lieu,Tang toc do mang,Mo rong bang thong,B

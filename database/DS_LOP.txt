@@ -1,0 +1,13 @@
+12
+D25CQCN01-N,Cong nghe thong tin 1 (Khoa 2025)
+D25CQCN02-N,Cong nghe thong tin 2 (Khoa 2025)
+D25CQCN03-N,Cong nghe thong tin 3 (Khoa 2025)
+D25CQCN04-N,Cong nghe thong tin 4 (Khoa 2025)
+D25CQCN05-N,Cong nghe thong tin 5 (Khoa 2025)
+D25CQAT01-N,An toan thong tin 1 (Khoa 2025)
+D25CQAT02-N,An toan thong tin 2 (Khoa 2025)
+D25CQDT01-N,Cong nghe da phuong tien 1 (K25)
+D25CQDT02-N,Cong nghe da phuong tien 2 (K25)
+D24CQCN01-N,Cong nghe thong tin 1 (Khoa 2024)
+D24CQCN02-N,Cong nghe thong tin 2 (Khoa 2024)
+D24CQAT01-N,An toan thong tin 1 (Khoa 2024)

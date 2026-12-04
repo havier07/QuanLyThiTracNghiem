@@ -1,0 +1,15 @@
+14
+INT1154,Cau truc du lieu & giai thuat
+BAS1203,Toan roi rac
+INT1332,Co so du lieu
+INT1319,Mang may tinh
+INT1314,He dieu hanh
+INT1306,Kien truc may tinh
+INT1339,Lap trinh huong doi tuong
+INT1340,Nhap mon cong nghe phan mem
+INT1341,Nhap mon tri tue nhan tao
+INT1358,Toan hoc cho khoa hoc may tinh
+INT1414,Lap trinh web
+INT1434,An toan va bao mat thong tin
+BAS1150,Xac suat thong ke
+BAS1224,Dai so tuyen tinh
